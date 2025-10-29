@@ -42,7 +42,7 @@ A simple expense tracking app built with React Native and Expo. Track your incom
 1. Clone the repo
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Normi333/expense-tracker.git
    cd expense-tracker
    ```
 
